@@ -1,8 +1,8 @@
-// src/components/portfolio.jsx
+
 import React, { useState, useEffect } from 'react';
 import { Github, Linkedin, Mail, ExternalLink, Menu, X, Code, Wrench, BookOpen } from 'lucide-react';
 
-// Navigation Component
+
 const Navigation = ({ activeSection, setActiveSection }) => {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
